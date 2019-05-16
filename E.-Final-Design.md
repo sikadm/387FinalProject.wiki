@@ -1,6 +1,6 @@
 The final design of the heart rate monitor and app consisted of a leaderboard, entry forms, graphs and pulse sensor interpretation as the main deliverables. Although they did not come together in the way I had originally intended, they do serve their purposes. While apple watches can do the same thing and some fitness centers have this kind of leaderboard, few people are willing to spend this kind of money or "friend" random strangers for the purpose of competition in the gym. In a more mobile form, this would be a great addition to a gym's rental program. When members swipe in, they could also register a band and track their status throughout the gym on monitors. With the components used in this prototype, the cost came to only $40. With different microprocessors and the cheapness of mass production, this kind of band would be much cheaper than any apple watch or fitbit.
 
-A video of the working capabilities can be seen [here](https://www.youtube.com/playlist?list=PLtWrxRg4ilEa0UO7STQ3gsQCAgjESa5m_).
+Videos of the working capabilities can be seen [here](https://www.youtube.com/playlist?list=PLtWrxRg4ilEa0UO7STQ3gsQCAgjESa5m_).
 
 ![entry form](https://github.com/sikadm/387FinalProject/blob/master/entryForm.png)
 
