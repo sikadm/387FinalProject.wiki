@@ -6,7 +6,7 @@ The circuit was fairly easy to put together. The Arduino playground code made it
 To make this more wearable, I would consider attaching the sensor to a wristband with a smaller microprocessor and bluetooth connection. However, with limited time, funds, and expertise, the project has not reached thus far. 
 
 ## The Graph
-Using my knowledge from the group project, using the matplotlib module was easiest to use for the graphs. While the Arduino Plotter does something similar, I took the approach of using python to make it more customizable and easier to read. It was difficult to get the animation to cooperate but using some of the tutorials found on matplotlib.org, the graph came together and functioned as expected.
+Using my knowledge from the group project, using the matplotlib module was easiest to use for the graphs. While the Arduino Plotter does something similar, I took the approach of using python to make it more customizable and easier to read. It was difficult to get the animation to cooperate but using some of the tutorials found on matplotlib.org, the graph came together and functioned as expected. 
 
 ## The Entry Form
 Again, wanting to focus more on python, I researched ways to create entry forms. In my research, the Tkinter module kept appearing as a suggestion so this was the approach I chose. The first problems I ran into was figuring out how to limit a user to only entering in numbers from the age and the weight and then deleting that once the information what "submitted". I was able to limit the entry form to only allowing digits but this complicated the clearing of the entry forms. 
@@ -15,4 +15,6 @@ Again, wanting to focus more on python, I researched ways to create entry forms.
 For the leaderboard, I found that most people used modules such as BeautifulTable and PrettyTable to create tables in python. While not as attractive as I had hoped it to be, it met the needs of this project. The leaderboard can easily be fed a series of lists that can be sorted. For this, the information collected through the entry form and the pulse data was put into lists and equations. This was probably the easiest component of the code. 
 
 ### Calorie Calculation
-While it is not possible to know exactly how many calories a person burns based only on their weight, age, and pulse, it is possible to estimate within reasonable certainty. The equation used can be see in the figure below. As the figure explains 
+While it is not possible to know exactly how many calories a person burns based only on their weight, age, and pulse, it is possible to estimate within reasonable certainty. The equation used can be see in the figure below. As the figure explains, it is based on a person's sex, weight, age and pulse but is more accurately calculated if you can consider the amount of CO2 being perspired. 
+
+![calorie calculation](https://github.com/sikadm/387FinalProject/blob/master/calorieCalculation.png)
