@@ -1,0 +1,1 @@
+talk about final product. Differentiate from others, proivde analysis of design with visuals, multimedia
