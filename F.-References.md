@@ -1,6 +1,6 @@
-Matplotlib documentation and tutorials
-https://matplotlib.org/
-Pulse Sensor Playground
+Matplotlib documentation and tutorials`br`
+https://matplotlib.org/`br`
+Pulse Sensor Playground`br`
 https://github.com/WorldFamousElectronics/PulseSensorPlayground
 How Pulse Sensor Works
 https://pulsesensor.com/pages/pulsesensor-playground-toolbox
