@@ -15,6 +15,6 @@ Again, wanting to focus more on python, I researched ways to create entry forms.
 For the leaderboard, I found that most people used modules such as BeautifulTable and PrettyTable to create tables in python. While not as attractive as I had hoped it to be, it met the needs of this project. The leaderboard can easily be fed a series of lists that can be sorted. For this, the information collected through the entry form and the pulse data was put into lists and equations. This was probably the easiest component of the code. 
 
 ### Calorie Calculation
-While it is not possible to know exactly how many calories a person burns based only on their weight, age, and pulse, it is possible to estimate within reasonable certainty. The equation used can be see in the figure below. As the figure explains, it is based on a person's sex, weight, age and pulse but is more accurately calculated if you can consider the amount of CO2 being perspired. 
+While it is not possible to know exactly how many calories a person burns based only on their weight, age, and pulse, it is possible to estimate within reasonable certainty. The equation used can be see in the figure below. As the figure explains, it is based on a person's sex, weight, age and pulse but is more accurately calculated if you can consider the amount of oxygen entering and leaving in the body. 
 
 ![calorie calculation](https://github.com/sikadm/387FinalProject/blob/master/calorieCalculation.png)
