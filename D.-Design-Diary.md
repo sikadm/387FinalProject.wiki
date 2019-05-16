@@ -18,3 +18,7 @@ For the leaderboard, I found that most people used modules such as BeautifulTabl
 While it is not possible to know exactly how many calories a person burns based only on their weight, age, and pulse, it is possible to estimate within reasonable certainty. The equation used can be see in the figure below. As the figure explains, it is based on a person's sex, weight, age and pulse but is more accurately calculated if you can consider the amount of oxygen entering and leaving in the body. 
 
 ![calorie calculation](https://github.com/sikadm/387FinalProject/blob/master/calorieCalculation.png)
+
+## Integration (Issue)
+While I thought these separate components would be easy to integrate together since it mainly used one program, it ended up being the downfall of this project. Several hours were spent trying to figure out the issue that kept appearing in the terminal (see below) regarding running matplotlib and tinter together. I read several forums and watched many youtube videos but each one lead me right back to this error. This is where the integration goal ended. 
+![error](https://github.com/sikadm/387FinalProject/blob/master/deadlyError.png)
